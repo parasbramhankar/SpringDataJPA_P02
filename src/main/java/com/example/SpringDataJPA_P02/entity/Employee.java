@@ -13,16 +13,16 @@ public class Employee {
     private String name;
     private String email;
     private int age;
-    private String Designation;
+    private String designation;
 
-    Employee(){}
+    Employee(){
 
-    public Employee(int id, String name, String email, int age, String designation) {
-        this.id = id;
+    }
+    public Employee(String name, String email, int age, String designation) {
         this.name = name;
         this.email = email;
         this.age = age;
-        Designation = designation;
+        this.designation = designation;
     }
 
     public int getId() {
@@ -58,10 +58,10 @@ public class Employee {
     }
 
     public String getDesignation() {
-        return Designation;
+        return designation;
     }
 
     public void setDesignation(String designation) {
-        Designation = designation;
+        this.designation = designation;
     }
 }
