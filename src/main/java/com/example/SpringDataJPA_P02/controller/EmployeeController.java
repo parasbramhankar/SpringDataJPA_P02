@@ -21,6 +21,7 @@ public class EmployeeController {
     @PostMapping("/save")
     public ResponseEntity<Employee> createEmployee(@RequestBody Employee employee){
         Employee employee1=employeeService.saveEmployee(employee);
+
         return ResponseEntity.status(HttpStatus.CREATED).body(employee1);
     }
 
